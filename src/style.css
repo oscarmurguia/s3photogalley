@@ -1,0 +1,203 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+
+  background: #f5f7fa;
+  color: #161e2d;
+}
+
+.container {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+  padding: 50px 0;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.aws-badge {
+  display: inline-block;
+
+  background: #232f3e;
+  color: white;
+
+  padding: 8px 14px;
+  border-radius: 20px;
+
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 18px;
+  color: #5f6b7a;
+}
+
+.upload-card {
+  background: white;
+
+  padding: 30px;
+
+  border-radius: 16px;
+
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.08);
+
+  margin-bottom: 40px;
+}
+
+.upload-card h2 {
+  margin-top: 0;
+}
+
+input[type="file"] {
+  display: block;
+
+  width: 100%;
+
+  margin: 25px 0;
+
+  padding: 16px;
+
+  background: #f5f7fa;
+
+  border: 2px dashed #cbd5e1;
+  border-radius: 10px;
+}
+
+button {
+  border: 0;
+
+  padding: 14px 24px;
+
+  border-radius: 8px;
+
+  background: #ff9900;
+  color: #161e2d;
+
+  font-size: 15px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+button.secondary {
+  background: #232f3e;
+  color: white;
+}
+
+#status {
+  margin-top: 20px;
+  font-weight: 600;
+}
+
+.success {
+  color: #087f23;
+}
+
+.error {
+  color: #b91c1c;
+}
+
+.gallery-section {
+  margin-top: 30px;
+}
+
+.gallery-header {
+  display: flex;
+
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 20px;
+
+  margin-bottom: 25px;
+}
+
+.gallery {
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fill, minmax(240px, 1fr));
+
+  gap: 20px;
+}
+
+.photo-card {
+  background: white;
+
+  border-radius: 14px;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.photo-card img {
+  width: 100%;
+  height: 220px;
+
+  object-fit: cover;
+
+  display: block;
+}
+
+.photo-info {
+  padding: 15px;
+}
+
+.photo-name {
+  font-weight: 700;
+
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.photo-date {
+  margin-top: 5px;
+
+  color: #6b7280;
+
+  font-size: 13px;
+}
+
+.empty {
+  background: white;
+
+  padding: 40px;
+
+  text-align: center;
+
+  border-radius: 14px;
+
+  grid-column: 1 / -1;
+}

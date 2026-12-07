@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <title>S3 Photo Gallery</title>
+</head>
+
+<body>
+
+  <main class="container">
+
+    <header>
+      <div class="aws-badge">AWS CLOUD LAB</div>
+
+      <h1>☁️ S3 Photo Gallery</h1>
+
+      <p>
+        Galería de fotografías almacenadas
+        directamente en Amazon S3
+        UNIVALLE
+      </p>
+    </header>
+
+    <section class="upload-card">
+
+      <h2>📤 Subir fotografía</h2>
+
+      <p>
+        Selecciona una imagen para almacenarla
+        como objeto en nuestro bucket S3.
+      </p>
+
+      <input
+        type="file"
+        id="photoInput"
+        accept="image/*"
+      />
+
+      <button id="uploadButton">
+        Subir a Amazon S3
+      </button>
+
+      <div id="status"></div>
+
+    </section>
+
+
+    <section class="gallery-section">
+
+      <div class="gallery-header">
+
+        <div>
+          <h2>🖼️ Objetos almacenados</h2>
+
+          <p>
+            Cada fotografía corresponde a un objeto
+            dentro del prefijo <strong>fotos/</strong>.
+          </p>
+        </div>
+
+        <button id="refreshButton" class="secondary">
+          🔄 Actualizar
+        </button>
+
+      </div>
+
+      <div id="gallery" class="gallery"></div>
+
+    </section>
+
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+
+</body>
+</html>
